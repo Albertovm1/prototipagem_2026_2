@@ -1,0 +1,34 @@
+
+menu "Configuracoes do Minimercado"
+
+    config WIFI_SSID
+        string "Wifi: "
+        default ""
+        help
+            Informe o nome da rede Wi-Fi que o ESP32 deve conectar.
+
+    config WIFI_PASSWORD
+        string "password: "
+        default ""
+        help
+            Informe a senha da rede Wi-Fi.
+
+    config SMARTSTOCK_API_BASE_URL
+        string "Endereco base da API SmartStock"
+        default "http://192.168.0.2:8080/v1"
+        help
+            Endereco base HTTP do backend SmartStock, incluindo /v1.
+
+    config SMARTSTOCK_WS_URL
+        string "Endereco WebSocket SmartStock"
+        default "ws://192.168.0.2:8080/ws/embarcado"
+        help
+            Endereco WebSocket usado pelos dispositivos embarcados.
+
+    config SMARTSTOCK_DEVICE_KEY
+        string "Chave publica do dispositivo"
+        default ""
+        help
+            UUID do dispositivo cadastrado no SmartStock.
+
+endmenu
